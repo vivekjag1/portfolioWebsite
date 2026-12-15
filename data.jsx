@@ -22,7 +22,7 @@ export const NEWS = [
   { date: "Aug 2026", tag: "Experience",    body: <>I'm pleased to be continuing my work at MIT Lincoln Laboratory as a Student Technical Assistant.</> },
   { date: "May 2026", tag: "Experience",    body: <>I'm excited to be starting a cybersecurity research internship at MIT Lincoln Laboratory.</> },
   { date: "May 2026", tag: "Education",    body: <>I graduated from Worcester Polytechnic Institute with a Bachelor of Science in Computer Science. I graduated with high distinction, and earned a concentration in cybersecurity.</> },
-  { date: "May 2026", tag: "Projects",    body: <> My Major Qualifying Project (MQP), completed with Charles Engler and Nicholas Golparvar and advised by Professor Robert J. Walls, has been awarded WPI's Provost's MQP Award for the top undergraduate research project in Computer Science.</>},
+  { date: "May 2026", tag: "Projects",    body: <> My Major Qualifying Project (MQP), advised by Professor Robert J. Walls, has been awarded WPI's Provost's MQP Award for the top undergraduate research project in Computer Science.</>},
 ];
 
 // Each entry in `bullets` may be:
