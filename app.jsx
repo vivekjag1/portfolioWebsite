@@ -119,10 +119,9 @@ function Research() {
   return (
     <section id="research">
       <SectionLabel num="02">Research Interests</SectionLabel>
-      <div className="research-grid">
+      <div className="interest-list">
         {RESEARCH.map((r, i) => (
-          <div className="research-card" key={i}>
-            <div className="num">{String(i + 1).padStart(2, "0")} ·</div>
+          <div className="interest-item" key={i}>
             <h3>{r.title}</h3>
             <p>{r.blurb}</p>
           </div>

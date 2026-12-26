@@ -302,30 +302,21 @@
     .news-date { padding-top: 0; }
   }
 
-  /* ─── RESEARCH ───────────────────────────────────────────────── */
-  .research-grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 14px;
+  /* ─── INTERESTS ──────────────────────────────────────────────── */
+  .interest-item {
+    display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); gap: 24px;
+    align-items: baseline;
+    padding: 18px 0; border-bottom: 1px dashed var(--line);
   }
-  .research-card {
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    padding: 18px 20px;
-    background: var(--bg-soft);
-    transition: border-color .2s ease, transform .2s ease;
-    min-width: 0;
-  }
-  .research-card:hover { border-color: var(--accent); }
-  .research-card .num {
-    font-family: var(--mono); font-size: 11px; color: var(--fg-mute); letter-spacing: 0.08em;
-    margin-bottom: 8px;
-  }
-  .research-card h3 {
+  .interest-item:first-child { padding-top: 0; }
+  .interest-item:last-child { border-bottom: 0; padding-bottom: 0; }
+  .interest-item h3 {
     font-family: var(--serif); font-weight: 500; font-size: 18px;
-    margin: 0 0 6px; letter-spacing: -0.005em;
+    margin: 0; letter-spacing: -0.005em;
   }
-  .research-card p {
-    margin: 0; font-size: 14px; line-height: 1.55; color: var(--fg-mute);
-    font-family: var(--sans);
+  .interest-item p { color: var(--fg-soft); margin: 0; }
+  @media (max-width: 600px) {
+    .interest-item { grid-template-columns: 1fr; gap: 4px; }
   }
 
   /* ─── PROJECTS ───────────────────────────────────────────────── */
