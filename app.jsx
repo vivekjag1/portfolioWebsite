@@ -229,10 +229,10 @@ function Projects() {
       <div className="proj-list">
         {PROJECTS.map((p, i) => (
           <article className="proj-item" key={i}>
+            <div className="proj-year">{p.year}</div>
             <div className="proj-head">
               <h3><a>{p.name}</a></h3>
             </div>
-            <div className="proj-year">{p.year}</div>
             <p className="proj-desc">{p.desc}</p>
             <div className="proj-stack">
               {p.stack.map((s) => <code key={s}>{s}</code>)}

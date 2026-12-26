@@ -11,10 +11,9 @@ export const PROFILE = {
 };
 
 export const RESEARCH = [
-  { title: "Kernel Security", blurb: "Memory safety, system hardening, and runtime defenses in the Linux kernel." },
-  { title: "Binary Reverse Engineering", blurb: "Reversing binaries to analyze source code structure and vulnerabilities." },
-  { title: "Compiler-Based Defenses", blurb: "Adding security instrumentation at compile time, particularly in the Linux kernel." },
-  { title: "Compartmentalization", blurb:"Segmenting legacy software into isolated compartments to enforce least privilege"}
+  { title: "Kernel Security", blurb: "My primary research interests are in Linux kernel security, particularly defenses that mitigate memory safety errors and cross-subsystem attacks. In the future, I'm interested in researching secure-by-design kernel architectures. " }, 
+  { title: "Compiler-Based Defenses", blurb: "I am also interested in developing the compiler infrastructure needed to integrate defenses into the kernel. Specifically, I want to explore how object lifetimes can be used to identify and protect security-relevant kernel operations when simple source-level edits are insufficient." },
+ { title: "Binary Reverse Engineering", blurb: "Reverse engineering is a growing research interest of mine. In particular, I want to examine embedded firmware and systems software, uncover malicious functionality hidden in their binaries, and develop techniques that work even when decompilers lag behind new programming languages." },
 
 ];
 
