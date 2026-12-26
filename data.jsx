@@ -18,6 +18,7 @@ export const RESEARCH = [
 ];
 
 export const NEWS = [
+  { date: "Sep 2026", tag: "Media",    body: <>I was featured in <a href="https://www.ll.mit.edu/news/summer-research-interns-take-national-security-challenges" target="_blank" rel="noreferrer">a story about my experience at MIT Lincoln Laboratory</a>.</> },
   { date: "Aug 2026", tag: "Experience",    body: <>I'm pleased to be continuing my work at MIT Lincoln Laboratory as a Student Technical Assistant.</> },
   { date: "May 2026", tag: "Experience",    body: <>I'm excited to be starting a cybersecurity research internship at MIT Lincoln Laboratory.</> },
   { date: "May 2026", tag: "Education",    body: <>I graduated from Worcester Polytechnic Institute with a Bachelor of Science in Computer Science. I graduated with high distinction, and earned a concentration in cybersecurity.</> },
